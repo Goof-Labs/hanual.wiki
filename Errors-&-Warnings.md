@@ -11,7 +11,7 @@ Below are the error codes and their meaning, to find the error code you have rec
 * 2 -> Error code meaning that the main.chnl file does not exist. Please compile your hanual program/code.
 * 3 -> Error code meaning corrupted or malformed byte code. Please re-compile your hanual program/code.
 * 4 -> Error code meaning invalid file, please feed the VM a valid .chnl file.
-* 5 -> Error code meaning invalid vm configuration in the vm.conifg file. Please either correct the config using the error digest or reset it to the default found [here](https://github.com/Goof-Labs/hanual/blob/main/src/vm/vm.config)
+* 5 -> Error code meaning invalid VM configuration in the vm.conifg file. Please either correct the configuration using the error digest or reset it to the default found [here](https://github.com/Goof-Labs/hanual/blob/main/src/vm/vm.config).
 
 ## VM Warning Codes
 * InvalidBytecode (6) -> Warning meaning that some of the byte code in the file is invalid or malformed and therefore has been skipped.
