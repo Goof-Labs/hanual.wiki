@@ -17,7 +17,7 @@ Here you can find the language documentation, F&Qs and any other essential infor
   * [Variables](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#variables)
   * [Input/Output (I/O)](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#io---inputoutput)
      * [Stdin/Stdout](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#standard-input--output-stdinstdout)
-* [Errors & Warning](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings)
+* [Errors & Warnings](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings)
   * [VM Error Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#vm-error-codes)
   * [VM Warning Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#vm-warning-codes)
   * [Compiling Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#compiling-errors)
