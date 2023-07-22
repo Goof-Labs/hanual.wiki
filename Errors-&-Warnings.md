@@ -6,9 +6,9 @@ hanual (As with many other languages) has it's own set of errors and warning (An
 ## VM Error Codes
 Below are the error codes and their meaning, to find the error code you have received, press control + f (Or command + f) to bring up the find/search menu in your browser. Then type in the error code you have received to get its meaning.
 
-* 0 -> Generic error code for failure
-* 1 -> Generic error code for success
-* 2 -> Error code meaning that the main.chnl file does not exist. Please compile your hanual program/code.
+* 0 -> Generic error code for an error has occurred. Please check the error digest for further information.
+* 1 -> Error code meaning that the main.chnl file is empty. Please re-compile/compile your hanual program.
+* 2 -> Error code meaning that the main.chnl file does not exist or cannot be read from. Please compile your hanual program/code and check for any permissions errors or incorrect permissions regarding to executables reading other files on your system.
 * 3 -> Error code meaning corrupted or malformed byte code. Please re-compile your hanual program/code.
 * 4 -> Error code meaning invalid file, please feed the VM a valid .chnl file.
 * 5 -> Error code meaning invalid VM configuration in the vm.conifg file. Please either correct the configuration using the error digest or reset it to the default found [here](https://github.com/Goof-Labs/hanual/blob/main/src/vm/vm.config).
