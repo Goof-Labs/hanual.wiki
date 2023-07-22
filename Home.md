@@ -19,4 +19,6 @@ _Important:_ When opening up an issue, please detail your problem explicitly. I.
 * [Errors & Warning](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning)
   * [VM Error Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#vm-error-codes)
   * [VM Warning Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#vm-warning-codes)
-  * [Parsing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#language--syntax-errors)
+  * [Compiling Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#compiling-errors)
+  * [Parsing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#parsing-errors)
+  * [Lexing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#lexing-errors)
