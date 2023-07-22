@@ -9,10 +9,14 @@ Is something broken or inaccurate? Feel free to open up an issue and tag it with
 
 _Important:_ When opening up an issue, please detail your problem explicitly. I.E: Detail directly and exactly what the issue is, for example: What the issue with the page is (Is the documentation incorrect, is it a grammatical mistake?), what page it is on and any other needed information.
 
-## Contents:
+## Contents
 * [Language Syntax](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax)
   * [Iteration](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#iteration)
   * [Data Structures](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#data-structures)
   * [Variables](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#variables)
   * [Input/Output (I/O)](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#io---inputoutput)
      * [Stdin/Stdout](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#standard-input--output-stdinstdout)
+* [Errors & Warning](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning)
+  * [VM Error Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#vm-error-codes)
+  * [VM Warning Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#vm-warning-codes)
+  * [Parsing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#language--syntax-errors)
