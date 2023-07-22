@@ -17,12 +17,12 @@ Here you can find the language documentation, F&Qs and any other essential infor
   * [Variables](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#variables)
   * [Input/Output (I/O)](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#io---inputoutput)
      * [Stdin/Stdout](https://github.com/Goof-Labs/hanual/wiki/Language-Syntax#standard-input--output-stdinstdout)
-* [Errors & Warning](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning)
-  * [VM Error Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#vm-error-codes)
-  * [VM Warning Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#vm-warning-codes)
-  * [Compiling Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#compiling-errors)
-  * [Parsing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#parsing-errors)
-  * [Lexing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warning#lexing-errors)
+* [Errors & Warning](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings)
+  * [VM Error Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#vm-error-codes)
+  * [VM Warning Codes](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#vm-warning-codes)
+  * [Compiling Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#compiling-errors)
+  * [Parsing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#parsing-errors)
+  * [Lexing Errors](https://github.com/Goof-Labs/hanual/wiki/Errors-&-Warnings#lexing-errors)
 
 ## Help! Something is broken/inaccurate!
 Is something broken or inaccurate? Feel free to open up an issue and tag it with Documentation if it's related to the language docs or Wiki if it's anything else. 
