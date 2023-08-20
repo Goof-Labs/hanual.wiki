@@ -1,7 +1,7 @@
 # hanual Errors & Warnings
 hanual (As with many other languages) has it's own set of errors and warning (And in the VM's case) error codes. Please see the below for these errors and what they mean...
 
-**⚠️ At this current time only the VM error codes are documented here, this will change soon. ⚠️**
+**⚠️ At this current time only the VM error codes & warnings are documented here, this will change soon. ⚠️**
 
 ## VM Error Codes
 Below are the error codes and their meaning, to find the error code you have received, press control + f (Or command + f) to bring up the find/search menu in your browser. Then type in the error code you have received to get its meaning.
